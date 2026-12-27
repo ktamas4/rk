@@ -1,0 +1,17 @@
+{
+  "version": "2026-12-27",
+  "extraTasks": {
+    "level1": { "hu": [], "en": [] },
+    "level2": { "hu": [], "en": [] },
+    "level3": { "hu": [], "en": [] }
+  },
+  "extraRoleplays": [],
+  "banner": {
+    "enabled": false,
+    "badge": { "hu": "Közösség", "en": "Community" },
+    "title": { "hu": "", "en": "" },
+    "body": { "hu": "", "en": "" },
+    "ctaLabel": { "hu": "", "en": "" },
+    "ctaUrl": ""
+  }
+}
