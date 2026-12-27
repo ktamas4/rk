@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Forró vizeken</string>
+    <string name="title_activity_main">Forró vizeken</string>
+    <string name="package_name">com.wadecounty.forrovizeken</string>
+    <string name="custom_url_scheme">com.wadecounty.forrovizeken</string>
+</resources>

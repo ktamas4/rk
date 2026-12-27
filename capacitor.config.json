@@ -1,0 +1,11 @@
+{
+  "appId": "com.wadecounty.forrovizeken",
+  "appName": "Forró vizeken",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

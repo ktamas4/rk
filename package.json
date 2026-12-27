@@ -1,0 +1,16 @@
+{
+  "name": "forro-vizeken",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Forró vizeken — 18+ couples game for Google Play",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^9.2.1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Forró vizeken",
+  "short_name": "Forró vizeken",
+  "description": "Páros pörgetős játék beleegyező felnőtteknek. Couples spinning-wheel game for consenting adults.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a4a56",
+  "theme_color": "#0a4a56",
+  "lang": "hu",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

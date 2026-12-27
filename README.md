@@ -1,8 +1,26 @@
-# Randikalandok
+# Forró vizeken
 
-A Wade County Kft. páros játéka (Google Play). Ez a repó a nyilvános weboldalt tartalmazza:
+Páros pörgetős játék beleegyező felnőtteknek (18+). Google Play / PWA.
 
-- `privacy.html` — Adatvédelmi tájékoztató / Privacy Policy
-- `index.html` — főoldal
+## Web / PWA
+Nyisd meg `index.html` kiszolgálón (a service workerhez HTTP kell):
 
-Élő oldal (GitHub Pages): https://ktamas4.github.io/rk/
+```bash
+python3 -m http.server 8080
+```
+
+Élő jogi oldalak (GitHub Pages):
+
+- https://ktamas4.github.io/rk/privacy.html
+- https://ktamas4.github.io/rk/terms.html
+- https://ktamas4.github.io/rk/support.html
+
+## Android (Capacitor)
+Lásd `PLAY_STORE_CHECKLIST.md`.
+
+```bash
+npm install
+npx cap sync android
+```
+
+Böngészős előnézetben a fizetés nem élő: a felület ezt jelzi. A Play-es csomagban a Google Play Billing kezeli az előfizetést.
