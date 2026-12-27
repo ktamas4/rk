@@ -13,5 +13,18 @@
     "body": { "hu": "", "en": "" },
     "ctaLabel": { "hu": "", "en": "" },
     "ctaUrl": ""
+  },
+  "giveaway": {
+    "nextDrawDate": {
+      "hu": "2027. február 14. (Valentin-nap)",
+      "en": "February 14, 2027 (Valentine's Day)"
+    },
+    "formUrl": "",
+    "latestWinner": {
+      "nickname": "",
+      "city": "",
+      "round": ""
+    },
+    "winners": []
   }
 }
